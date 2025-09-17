@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/Shivamdubey3/ReactApplication-test/static/css/main.d5ce280a.css",
+    "main.js": "/Shivamdubey3/ReactApplication-test/static/js/main.25f66112.js",
+    "static/js/453.39bb0a79.chunk.js": "/Shivamdubey3/ReactApplication-test/static/js/453.39bb0a79.chunk.js",
+    "static/media/Banner-2.jpg": "/Shivamdubey3/ReactApplication-test/static/media/Banner-2.6263573cfea6c4c72acf.jpg",
+    "static/media/logo.svg": "/Shivamdubey3/ReactApplication-test/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/Shivamdubey3/ReactApplication-test/index.html",
+    "main.d5ce280a.css.map": "/Shivamdubey3/ReactApplication-test/static/css/main.d5ce280a.css.map",
+    "main.25f66112.js.map": "/Shivamdubey3/ReactApplication-test/static/js/main.25f66112.js.map",
+    "453.39bb0a79.chunk.js.map": "/Shivamdubey3/ReactApplication-test/static/js/453.39bb0a79.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d5ce280a.css",
+    "static/js/main.25f66112.js"
+  ]
+}
